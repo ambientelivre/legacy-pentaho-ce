@@ -248,6 +248,8 @@ Currently only versions 9.4, 9.3, 9.2 and 8.3.
 
 [prd-ce-3.9.1-GA](https://github.com/ambientelivre/legacy-pentaho-ce/releases/download/prd-ce-3.9.1-GA/prd-ce-3.9.1-GA.zip)
 
+[prd-source-3.9.1-GA](https://github.com/ambientelivre/legacy-pentaho-ce/releases/download/prd-source-3.9.1-GA/prd-source-3.9.1-GA.zip)
+
 [prd-ce-3.9.0-GA ZIP](https://github.com/ambientelivre/legacy-pentaho-ce/releases/download/prd-ce-3.9.0-GA/prd-ce-3.9.0-GA.zip)
 
 [prd-ce-3.9.0-GA TAR](https://github.com/ambientelivre/legacy-pentaho-ce/releases/download/prd-ce-3.9.0-GA/prd-ce-3.9.0-GA.tar.gz)
